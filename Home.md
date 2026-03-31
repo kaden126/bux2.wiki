@@ -2,9 +2,11 @@ Welcome to the bux2 wiki!
 
 This wiki details the usage and configuration for the `bux2` cli and `bux2.toml` config format.
 
-[About the project](https://github.com/kaden126/bux2/wiki/Home/#project)
-[Links](https://github.com/kaden126/bux2/wiki/Home/#links)
-[Install](https://github.com/kaden126/bux2/wiki/Home/#install)
+- [About the project](https://github.com/kaden126/bux2/wiki/Home/#project)
+
+- [Links](https://github.com/kaden126/bux2/wiki/Home/#links)
+
+- [Install](https://github.com/kaden126/bux2/wiki/Home/#install)
 
 # Project
 Some information about what `bux2` is.
@@ -24,9 +26,23 @@ Configuration is also split across several files, which causes repetition of inf
 # Links
 
 Some helpful `bux2` related links:
-[crate]()
-[repository]()
-[this wiki]()
+- [crate](https://crates.io/crates/bux2)
+
+- [repository](https://github.com/kaden126/bux2)
+
+- [this wiki](https://github.com/kaden126/bux2/wiki/Home)
+
+- [releases + binaries](https://github.com/kaden126/bux2/releases)
+
 > Coming soon: docs.rs!
 
 # Install
+Install bux2 from source with [cargo](https://github.com/rust-lang/cargo):
+```
+cargo install bux2 --locked
+```
+Install prebuilt binary with [cargo-binstall](https://github.com/cargo-bins/cargo-binstall):
+```
+cargo binstall bux2
+```
+Or, download a prebuilt binary from the [releases](https://github.com/kaden126/bux2/releases) page.
