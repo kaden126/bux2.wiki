@@ -3,7 +3,7 @@ Welcome to the bux2 wiki!
 This wiki details the usage and configuration for the `bux2` cli and `bux2.toml` config format.
 
 [About the project](https://github.com/kaden126/bux2/wiki/Home/#project)
-[Links](https://github.com/kaden126/bux2/wiki/Home/#links
+[Links](https://github.com/kaden126/bux2/wiki/Home/#links)
 [Install](https://github.com/kaden126/bux2/wiki/Home/#install)
 
 # Project
@@ -22,5 +22,11 @@ Configuration is also split across several files, which causes repetition of inf
 `bux2`'s `bux2.toml` unifies and simplifies the interface, generating many `build2` files from a single TOML file.
 
 # Links
+
+Some helpful `bux2` related links:
+[crate]()
+[repository]()
+[this wiki]()
+> Coming soon: docs.rs!
 
 # Install
