@@ -2,6 +2,8 @@
 A guide to the keys and values of `bux2`'s configuration file.
 
 ## [package]
+The `[package]` table contains project metadata. This table is required.
+
 - `name: String`
 The name of your project (required). 
 
@@ -34,4 +36,48 @@ Url to project repository (optional). Struct [Url](https://docs.rs/url/latest/ur
 - `documentation: Url`
 Url to project documentation (optional). Struct [Url](https://docs.rs/url/latest/url/struct.Url.html).
 
-# Other fields TODO
+## [extensions]
+The `[extensions]` table contains file extensions. This table keeps extensions stable across the package. This table and all of it's keys are optional.
+
+- `sources: String`
+The file extension that source files use.
+
+- `header: String`
+The file extension that header files use.
+
+- `modules: String`
+The file extension that module files use.
+
+## [ [ target ] ]
+Defines a target to be built. At least one `[[target]]` table must be present. All fields are required.
+
+- `name: String`
+The name of the target.
+
+- `type: TargetType`
+The type of target to build. Accepted values are: "exe", "Exe", "EXE", "lib", "Lib", "LIB".
+
+- `src: Path`
+Path to the root of the target source directory.
+
+## [profile.<NAME>]
+Profiles are reusable build configurations. The <NAME> placeholder should be replaced with the desired profile name. At least one profile must be specified. All the fields of this table are optional.
+
+- `compiler: String`
+The compiler program to use to compile the project.
+
+- `std: String`
+The C++ standard to set when compiling the project. 
+> Use standard values such as "c++17", "gnu++14", or "latest". NOT values like "11" or "23".
+
+- `coptions: Vector of String`
+Flags passed at *c*ompile time.
+
+- `poptions: Vector of String`
+Flags passed at *p*reprocess time.
+
+- `loptions: Vector of String`
+Flags passed at *l*ink time.
+
+- `modules: Boolean`
+Enable C++20 modules. (Disabled by default)
