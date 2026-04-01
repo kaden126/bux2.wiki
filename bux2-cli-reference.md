@@ -94,8 +94,6 @@ Submit the package to build2 ci.
 Usage: bux2 ci --profile <PROFILE>
 
 Options:
-  -p, --profile <PROFILE>
-
 
   -h, --help
           Print help (see a summary with '-h')
@@ -140,8 +138,6 @@ Publish the package to https://cppget.org.
 Usage: bux2 publish --profile <PROFILE>
 
 Options:
-  -p, --profile <PROFILE>
-
 
   -h, --help
           Print help (see a summary with '-h')
