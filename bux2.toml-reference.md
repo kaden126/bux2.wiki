@@ -60,7 +60,7 @@ The type of target to build. Accepted values are: "exe", "Exe", "EXE", "lib", "L
 - `src: Path`
 Path to the root of the target source directory.
 
-## [profile.<NAME>]
+## [profile.NAME]
 Profiles are reusable build configurations. The <NAME> placeholder should be replaced with the desired profile name. At least one profile must be specified. All the fields of this table are optional.
 
 - `compiler: String`
