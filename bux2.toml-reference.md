@@ -61,7 +61,7 @@ The type of target to build. Accepted values are: "exe", "Exe", "EXE", "lib", "L
 Path to the root of the target source directory.
 
 ## [profile.NAME]
-Profiles are reusable build configurations. The <NAME> placeholder should be replaced with the desired profile name. At least one profile must be specified. All the fields of this table are optional.
+Profiles are reusable build configurations. The NAME placeholder should be replaced with the desired profile name. At least one profile must be specified. All the fields of this table are optional.
 
 - `compiler: String`
 The compiler program to use to compile the project.
@@ -81,3 +81,31 @@ Flags passed at *l*ink time.
 
 - `modules: Boolean`
 Enable C++20 modules. (Disabled by default)
+
+## [dependencies]
+Specify dependencies to be fetched from [cppget.org](https://cppget.org), version control, or a local path (optional).
+
+- `channels: Vector of Channel`
+Accepted channels are "stable", "testing", "alpha", "beta", and "legacy".
+
+The rest of the keys are considered dependency declarations, which contain different keys depending on where they are fetched from. They all share the `version` and `targets` keys (which are required):
+
+- `version: VersionReq`
+A semver string to specify dependency version requirement.
+Struct [`VersionReq`](https://docs.rs/semver/latest/semver/struct.VersionReq.html).
+
+- `targets: Vector of String`
+The name of the targets produced by the dependency to link to.
+
+- `repo: Url`
+A url to the repository where the dependency source code is found.
+**Version control dependencies ONLY.**
+
+- `path: Path`
+A path to the project root of a dependency on the local machine.
+**Local machine dependencies ONLY.**
+
+## [build-dependencies]
+The [build-dependencies table uses the same format as the above [dependencies] table. 
+
+However, build time dependencies ***are not yet fully supported by bux2***.
