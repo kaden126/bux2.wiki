@@ -42,3 +42,107 @@ Options:
   -h, --help
           Print help (see a summary with '-h')
 ```
+
+## init
+```
+$ bux2 init --help
+Initialize a profile specified in `bux2.toml`.
+
+Usage: bux2 init --profile <PROFILE>
+
+Options:
+  -p, --profile <PROFILE>
+
+
+  -h, --help
+          Print help (see a summary with '-h')
+```
+## deinit
+```
+$ bux2 deinit --help
+Deinitialize and remove an active profile.
+
+Usage: bux2 deinit --profile <PROFILE>
+
+Options:
+  -p, --profile <PROFILE>
+
+
+  -h, --help
+          Print help (see a summary with '-h')
+```
+## new
+```
+$ bux2 new --help
+Generate a new template package.
+
+Usage: bux2 new <NAME>
+
+Arguments:
+  <NAME>
+
+
+Options:
+  -h, --help
+          Print help (see a summary with '-h')
+```
+# ci
+```
+$ bux2 ci --help
+Submit the package to build2 ci.
+
+Usage: bux2 ci --profile <PROFILE>
+
+Options:
+  -p, --profile <PROFILE>
+
+
+  -h, --help
+          Print help (see a summary with '-h')
+```
+## fetch
+```
+$ bux2 fetch --help
+Fetch dependencies.
+
+Usage: bux2 fetch --profile <PROFILE>
+
+Options:
+  -p, --profile <PROFILE>
+
+
+  -h, --help
+          Print help (see a summary with '-h')
+```
+## clean
+```
+$ bux2 clean --help
+Remove build artifacts.
+
+Usage: bux2 clean [OPTIONS] --profile <PROFILE>
+
+Options:
+  -p, --profile <PROFILE>
+
+
+  -r, --recursive
+
+
+  -h, --help
+          Print help (see a summary with '-h')
+```
+
+# publish
+```
+$ bux2 publish --help
+Publish the package to https://cppget.org.
+
+Usage: bux2 publish --profile <PROFILE>
+
+Options:
+  -p, --profile <PROFILE>
+
+
+  -h, --help
+          Print help (see a summary with '-h')
+```
